@@ -1,0 +1,6 @@
+INSERT INTO students
+(student_id, student_name, email, age)
+VALUES
+(501, 'Arun Prakash', 'arun@example.com', 20),
+(502, 'Kavya Devi', 'kavya@example.com', 19),
+(503, 'Rohit Kumar', 'rohit@example.com', 21);

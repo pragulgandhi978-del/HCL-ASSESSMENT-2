@@ -1,0 +1,5 @@
+INSERT INTO courses
+(course_id, course_name, duration_months)
+VALUES
+(601, 'Python Programming', 6),
+(602, 'Data Science', 8);

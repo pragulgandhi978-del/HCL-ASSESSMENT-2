@@ -1,0 +1,8 @@
+
+INSERT INTO enrollments
+(enrollment_id, student_id, course_id)
+VALUES
+(701, 501, 601),
+(702, 502, 601),
+(703, 503, 602);
+
